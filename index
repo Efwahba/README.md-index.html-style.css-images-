@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handmade Jewelry</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: #fff0f6;
+      color: #4a2e3c;
+    }
+
+    header {
+      background: #f8c1d6;
+      padding: 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      color: #8b3e5f;
+    }
+
+    header p {
+      font-size: 1.2em;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #8b3e5f;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      margin-top: 40px;
+      background: #f8c1d6;
+      padding: 15px;
+      text-align: center;
+      color: #8b3e5f;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Handmade Jewelry 💖</h1>
+    <p>Unique, girly pieces made with love</p>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>All our jewelry is handmade (“bijoux faits maison”) with care and passion. Each piece is unique and crafted to bring joy.</p>
+    <p>A portion of every sale goes to charity, helping make a positive impact!</p>
+  </section>
+
+  <section>
+    <h2>Our Creations</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Bracelet" alt="Pink Bracelet">
+        <h3>Pink Bracelet</h3>
+        <p>Delicate, handmade bracelet with love 💕</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Necklace" alt="Cute Necklace">
+        <h3>Cute Necklace</h3>
+        <p>Girly necklace perfect for any outfit</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Earrings" alt="Heart Earrings">
+        <h3>Heart Earrings</h3>
+        <p>Shiny earrings with handmade charm</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Ring" alt="Silver Ring">
+        <h3>Silver Ring</h3>
+        <p>Unique, dainty ring for everyday sparkle</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Charm" alt="Charm Bracelet">
+        <h3>Charm Bracelet</h3>
+        <p>Handmade bracelet with cute charms ✨</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Handmade Jewelry – All rights reserved.</p>
+    <p>A portion of all sales is donated to charity 💖</p>
+  </footer>
+</body>
+</html>
